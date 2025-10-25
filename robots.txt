@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /dashboard
+Disallow: /chat
+Disallow: /matching
+Disallow: /preparation
+Disallow: /messenger
+Disallow: /agents
+Disallow: /wishlist
+Disallow: /archived-connections
+Disallow: /profile
+
+Allow: /
+
+Sitemap: https://gopluto.ai/sitemap.xml
